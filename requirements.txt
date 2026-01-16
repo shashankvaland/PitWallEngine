@@ -1,0 +1,16 @@
+# --- Data Ingestion & Storage ---
+fastf1==3.3.0          # The library that fetches official F1 timing data
+pandas>=2.0.0          # Used for DataFrames (tabular data manipulation)
+duckdb>=0.9.0          # The local SQL database to store your cleaned data
+
+# --- Machine Learning & Math ---
+scikit-learn>=1.3.0    # Contains the models (Random Forest, XGBoost, etc.)
+numpy>=1.24.0          # Mathematical operations (arrays, matrices)
+
+# --- Experiment Tracking (MLOps) ---
+mlflow>=2.7.0          # Tracks your model runs, metrics, and saves the best model
+
+# --- Model Serving (API) ---
+fastapi>=0.100.0       # Creates the web API so others can use your model
+uvicorn>=0.23.0        # The server that runs the FastAPI app
+pydantic>=2.0.0        # Enforces data rules (e.g., "TyreAge must be a number")

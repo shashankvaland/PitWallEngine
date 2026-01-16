@@ -1,0 +1,21 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# The massive FastF1 data cache (Don't upload this!)
+cache/
+
+# The Database and Data files (Users should generate these themselves)
+data/
+
+# MLflow experiments (Local logs)
+mlruns/
+experiments/
+
+# Virtual Environment (If you use one)
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/
